@@ -20,7 +20,7 @@ This project is organized into the following directories:
 ## PC Tools
 - [SkyLoader](https://github.com/HerokeyVN/SkyLoader) - A Windows launcher and plugin loader for Sky.
 - [Sky Toolkit v0.1.4](./PC/SkyToolkit/sky-toolkit.dll) - A utility plugin for the PC version of Sky. Install it through SkyLoader.
-- [Moona's Bakery v2.2.1](https://github.com/LunaYuma/MoonasBakery-PC) - A free mod menu for the Steam version of Sky, with its own loader! Player, World, Teleport, Nearby, ESP, CRs and more.
+- [Moona's Bakery v3.0.0](https://github.com/LunaYuma/MoonasBakery-PC) - A free mod menu for the Steam version of Sky, with its own loader! Player, World, Teleport, Nearby, ESP, CRs and more.
 
 ## Goal
 The goal is to democratize game customization, allowing all players to discover and enjoy new ways of experiencing games beyond the standard gameplay.
@@ -48,7 +48,10 @@ https://t.me/+FDFtJV14REQ0M2Rl
 - Discord - That Modding Community: https://discord.gg/tSBxCeQvZS
 - Discord - Spooky House: https://discord.gg/bgAdjQgnxf
 - Discord - Sky CotL Shelter: https://discord.com/invite/MzQFnr3RPZ
-- Discord - Sky Research Lab: https://discord.com/invite/Zq7vu9TyFJ
+- Discord - Sky Research Lab:
+https://discord.com/invite/Zq7vu9TyFJ
+- Discord - Moona's Bakery:
+https://discord.gg/xpdDNs3nga
 - Discord - Sky Community Hub (SkyLoader & Sky Toolkit): https://discord.gg/qjnenSWA6N
 
 ### Music Sheets
